@@ -16,7 +16,7 @@ const Navbar = () => {
       <div className="navbar-container">
         <NavLink to="/" className="navbar-logo" onClick={closeMenu}>
           <img src={"https://www.bmw.in/content/dam/bmw/common/images/logo-icons/BMW/BMW_White_Logo.svg.asset.1670245093434.svg"} alt="BMW Logo" className="navbar-logo-image" />
-          BMW
+         ASHIN's BMW
         </NavLink>
 
         <button

@@ -7,6 +7,7 @@ import Contact from './Pages/Contact';
 import Gallery from './Componets/Gallery';
 
 
+
 function App() {
   return (
     <div>
