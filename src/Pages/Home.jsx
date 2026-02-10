@@ -42,7 +42,7 @@ const Home = () => {
        <FadeInSection>
   <section className="hero-banner">
     <div className="hero-content">
-      <h1>50 YEARS OF BMW</h1>
+      <h1>5 YEARS OF BMW</h1>
       <p>Innovation. Performance. Legacy.</p>
       <button>Check More</button>
     </div>
